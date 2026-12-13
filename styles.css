@@ -308,7 +308,6 @@ textarea:focus-visible {
   outline-offset: 2px;
 }
 
-/* Fields flagged by checkout validation */
 .checkout-form [aria-invalid="true"] {
   border-color: #dc2626;
   background: #fef2f2;
